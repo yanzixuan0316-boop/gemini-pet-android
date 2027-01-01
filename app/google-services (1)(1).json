@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "304448228874",
+    "project_id": "gemini-pet-memory",
+    "storage_bucket": "gemini-pet-memory.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:304448228874:android:3a39fe6160590499e919f3",
+        "android_client_info": {
+          "package_name": "com.geminipet.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNiii9NfSPOiizHh6yLu7ATIn6LCntBUQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
